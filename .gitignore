@@ -1,3 +1,37 @@
 memory-bank/
 .vscode
 .roomodes
+
+# ZFlow: AI Working Memory (local only)
+.context_portal/
+*.db
+*.db-shm
+*.db-wal
+
+# ZFlow: MCP Server Logs
+logs/
+*.log
+
+# ZFlow: Temporary AI Scratch
+.ai/scratch/
+.ai/temp/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+
+# IDE Settings (keep shared, ignore personal)
+.idea/workspace.xml
+
+# Language-specific ignores (add as needed)
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+# ZFlow - KnowledgeGraph is local only
+~/.knowledge-graph/knowledgegraph.db
