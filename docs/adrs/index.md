@@ -29,11 +29,13 @@ Create an ADR for decisions that:
 - [0004. Zettelkasten Method for Evolving Knowledge](0004-zettelkasten-for-evolving-knowledge.md)
 - [0005. Immutable ADRs for Architectural Decisions](0005-immutable-adrs-for-decisions.md)
 - [0006. Specialized AI Modes for Development Phases](0006-specialized-ai-modes.md)
+- [0007. Shodh-Memory over KnowledgeGraph MCP](0007-shodh-memory-over-knowledgegraph-mcp.md) *(supersedes 0003)*
+- [0008. Single Shodh Instance with Tenant Isolation](0008-single-shodh-instance-tenant-isolation.md)
 
 ## Creating New ADRs
 
 1. Copy `template.md` to new file: `NNNN-descriptive-title.md`
-2. Use next available sequential number (0007)
+2. Use next available sequential number (0009)
 3. Fill in all sections of the template
 4. Set Status to "Proposed" initially
 5. After team review, update Status to "Accepted"

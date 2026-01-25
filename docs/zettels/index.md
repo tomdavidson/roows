@@ -39,6 +39,11 @@ Use the template: [template.md](template.md)
 
 ## All Zettels (Chronological)
 
+### 2026-01-24
+
+- [Memory vs Knowledge Distinction](2026-01-24-memory-vs-knowledge-distinction.md) - Infinite memory ≠ on-the-fly knowledge; memory is raw log, knowledge is derived
+- [Cross-Client MCP Configuration](2026-01-24-cross-client-mcp-configuration.md) - Same zflow workflow across Roo, LibreChat, Perplexity via prompts + MCP config
+
 ### 2025-11-11
 
 - [Knowledge Promotion Workflow](20251111-knowledge-promotion-workflow.md) - How knowledge flows between tiers
@@ -62,6 +67,10 @@ Structure notes organize related zettels by topic. They emerge naturally as clus
 ### AI Integration
 - [AI Working Memory Strategy](20251111-ai-working-memory-strategy.md)
 - [Boomerang Delegation Pattern](20251111-boomerang-delegation-pattern.md)
+- [Memory vs Knowledge Distinction](2026-01-24-memory-vs-knowledge-distinction.md)
+
+### Multi-Client & Configuration
+- [Cross-Client MCP Configuration](2026-01-24-cross-client-mcp-configuration.md)
 
 ### Documentation Patterns
 - [Atomic Zettel Structure](20251111-atomic-zettel-structure.md)

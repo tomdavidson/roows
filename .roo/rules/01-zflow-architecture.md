@@ -4,7 +4,7 @@
 
 ## Overview
 
-You are operating within **ZFlow**, a self-documenting development workflow with three knowledge tiers:
+You are operating within **ZFlow**, a development only tool that will not be integrated into the project specifications. ZFlow is a self-documenting development workflow with three knowledge tiers:
 
 ```
 ┌─────────────────────────────────────────────┐
